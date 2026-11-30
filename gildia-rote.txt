@@ -1,5 +1,5 @@
 gracz;postać;relic
-@dane;2026-11-28T14:24:06.755Z;2026-11-23T13:58:35.104520+00:00
+@dane;2026-11-30T06:45:29.664Z;2026-11-23T13:58:43.250533+00:00
 Mariano;4-LOM;5
 Mariano;50R-T;7
 Mariano;Aayla Secura;3
@@ -230,7 +230,7 @@ Mariano;Kelleran Beq;8
 Mariano;Ki-Adi-Mundi;5
 Mariano;Kit Fisto;5
 Mariano;Kix;6
-Mariano;Kleya Marki;5
+Mariano;Kleya Marki;6
 Mariano;Krrsantan;8
 Mariano;Kuiil;5
 Mariano;KX Security Droid;6
@@ -258,7 +258,7 @@ Mariano;Marrok;7
 Mariano;Master Qui-Gon;5
 Mariano;Darth Maul;7
 Mariano;Maul (Hate-Fueled);1
-Mariano;Maul;-1
+Mariano;Maul;1
 Mariano;Maz Kanata;-1
 Mariano;Merrin;5
 Mariano;MG-100 StarFortress SF-17;7*
@@ -738,7 +738,7 @@ Kamilinho;Talia;-1
 Kamilinho;Tarfful;-1
 Kamilinho;Teebo;-1
 Kamilinho;The Mandalorian;3
-Kamilinho;The Mandalorian (Beskar Armor);5
+Kamilinho;The Mandalorian (Beskar Armor);6
 Kamilinho;The Ronin;-1
 Kamilinho;Third Sister;-1
 Kamilinho;TIE Advanced x1;7*
@@ -946,7 +946,7 @@ Pjoter;Gar Saxon;5
 Pjoter;Gauntlet Starfighter;7*
 Pjoter;General Hux;6
 Pjoter;General Kenobi;8
-Pjoter;General Skywalker;-1
+Pjoter;General Skywalker;0
 Pjoter;General Syndulla;5
 Pjoter;Geonosian Brood Alpha;5
 Pjoter;Geonosian Soldier;5
@@ -1184,7 +1184,7 @@ Pjoter;Wedge Antilles's X-wing;7*
 Pjoter;Biggs Darklighter's X-wing;7*
 Pjoter;Resistance X-wing;7*
 Pjoter;Yoda & Chewie;6
-Pjoter;Yoda (Dark Side Vision);5
+Pjoter;Yoda (Dark Side Vision);6
 Pjoter;Vandor Chewbacca;5
 Pjoter;Young Han Solo;7
 Pjoter;Young Lando Calrissian;7
@@ -1391,6 +1391,7 @@ JaśnieOświecony;Jawa;-1
 JaśnieOświecony;Jawa Engineer;-1
 JaśnieOświecony;Jawa Scavenger;-1
 JaśnieOświecony;Jaxxon;-1
+JaśnieOświecony;Jedi Knight Cal Kestis;-1
 JaśnieOświecony;Jedi Consular;-1
 JaśnieOświecony;Jedi Knight Guardian;-1
 JaśnieOświecony;Jedi Knight Revan;3
@@ -1572,7 +1573,6 @@ JaśnieOświecony;Zam Wesell;-1
 JaśnieOświecony;Garazeb "Zeb" Orrelios;-1
 JaśnieOświecony;Zorii Bliss;-1
 JaśnieOświecony;Zuckuss;-1
-JaśnieOświecony;Jedi Knight Cal Kestis;-1
 Dark Darious;4-LOM;-1
 Dark Darious;50R-T;-1
 Dark Darious;Aayla Secura;3
@@ -4274,365 +4274,6 @@ Kszyrzyk;Zam Wesell;-1
 Kszyrzyk;Garazeb "Zeb" Orrelios;-1
 Kszyrzyk;Zorii Bliss;-1
 Kszyrzyk;Zuckuss;-1
-ultrasakai405;4-LOM;-1
-ultrasakai405;50R-T;-1
-ultrasakai405;Aayla Secura;-1
-ultrasakai405;Adelphi Ranger;-1
-ultrasakai405;Lando Calrissian;-1
-ultrasakai405;Admiral Ackbar;0
-ultrasakai405;Admiral Piett;8
-ultrasakai405;Admiral Raddus;-1
-ultrasakai405;Ahsoka Tano (Snips);2
-ultrasakai405;Amilyn Holdo;-1
-ultrasakai405;Jedi Knight Anakin;0
-ultrasakai405;CC-1119 "Appo";-1
-ultrasakai405;Clone Sergeant's ARC-170;7*
-ultrasakai405;Rex's ARC-170;7*
-ultrasakai405;ARC Trooper;-1
-ultrasakai405;The Armorer;-1
-ultrasakai405;Asajj Ventress (Dark Disciple);-1
-ultrasakai405;Asajj Ventress;-1
-ultrasakai405;Aurra Sing;-1
-ultrasakai405;B1 Battle Droid;-1
-ultrasakai405;Mercenary Guard Droid (B1);-1
-ultrasakai405;B2 Super Battle Droid;-1
-ultrasakai405;Echo;-1
-ultrasakai405;Hunter;1
-ultrasakai405;Omega;-1
-ultrasakai405;Tech;-1
-ultrasakai405;Wrecker;-1
-ultrasakai405;Barriss Offee;5
-ultrasakai405;Bastila Shan;-1
-ultrasakai405;Bastila Shan (Fallen);-1
-ultrasakai405;Batcher;5
-ultrasakai405;Baylan Skoll;-1
-ultrasakai405;Baze Malbus;-1
-ultrasakai405;BB-8;-1
-ultrasakai405;Biggs Darklighter;-1
-ultrasakai405;Colonel Ward;-1
-ultrasakai405;Bistan;-1
-ultrasakai405;Plo Koon's Jedi Starfighter;7*
-ultrasakai405;Boba Fett;5
-ultrasakai405;Boba Fett, Scion of Jango;0
-ultrasakai405;Bodhi Rook;-1
-ultrasakai405;Bo-Katan Kryze;0
-ultrasakai405;Gungan Boomadier;8
-ultrasakai405;Bossk;0
-ultrasakai405;Boss Nass;8
-ultrasakai405;Boushh (Leia Organa);0
-ultrasakai405;Brutus;-1
-ultrasakai405;BT-1;-1
-ultrasakai405;Rebel B-wing;3*
-ultrasakai405;Threepio & Chewie;-1
-ultrasakai405;C-3PO;-1
-ultrasakai405;Cad Bane;5
-ultrasakai405;Cal Kestis;-1
-ultrasakai405;Canderous Ordo;-1
-ultrasakai405;Chimaera;7*
-ultrasakai405;Finalizer;7*
-ultrasakai405;Endurance;7*
-ultrasakai405;Malevolence;6*
-ultrasakai405;Home One;7*
-ultrasakai405;Executrix;7*
-ultrasakai405;Captain Drogan;-1
-ultrasakai405;Captain Enoch;-1
-ultrasakai405;Captain Rex;2
-ultrasakai405;Captain Silvo;-1
-ultrasakai405;Captain Tarpals;8
-ultrasakai405;Cara Dune;0
-ultrasakai405;Captain Carson Teva;-1
-ultrasakai405;Carth Onasi;-1
-ultrasakai405;Cassian Andor;-1
-ultrasakai405;CC-2224 "Cody";-1
-ultrasakai405;Cere Junda;-1
-ultrasakai405;Chewbacca;0
-ultrasakai405;Chief Chirpa;-1
-ultrasakai405;Chief Nebit;-1
-ultrasakai405;Chirrut Îmwe;-1
-ultrasakai405;Chopper;0
-ultrasakai405;Cinta Kaz;-1
-ultrasakai405;Clone Sergeant - Phase I;-1
-ultrasakai405;Clone Wars Chewbacca;-1
-ultrasakai405;Colonel Starck;-1
-ultrasakai405;Commander Luke Skywalker;3
-ultrasakai405;Kylo Ren's Command Shuttle;6*
-ultrasakai405;Coruscant Underworld Police;-1
-ultrasakai405;Count Dooku;1
-ultrasakai405;Crosshair (Scarred);5
-ultrasakai405;CT-21-0408 "Echo";-1
-ultrasakai405;CT-5555 "Fives";-1
-ultrasakai405;CT-7567 "Rex";-1
-ultrasakai405;Old Daka;-1
-ultrasakai405;Dark Trooper;3
-ultrasakai405;Darth Malak;-1
-ultrasakai405;Darth Nihilus;-1
-ultrasakai405;Darth Revan;-1
-ultrasakai405;Darth Sidious;-1
-ultrasakai405;Darth Sion;-1
-ultrasakai405;Darth Talon;7
-ultrasakai405;Darth Traya;-1
-ultrasakai405;Dash Rendar;-1
-ultrasakai405;Dathcha;-1
-ultrasakai405;Death Trooper;-1
-ultrasakai405;Death Trooper (Peridea);-1
-ultrasakai405;Dedra Meero;-1
-ultrasakai405;Dengar;7
-ultrasakai405;Depa Billaba;-1
-ultrasakai405;Director Krennic;-1
-ultrasakai405;Disguised Clone Trooper;-1
-ultrasakai405;Droideka;-1
-ultrasakai405;Ebon Hawk;4*
-ultrasakai405;Eeth Koth;-1
-ultrasakai405;Eighth Brother;7
-ultrasakai405;Embo;-1
-ultrasakai405;Emperor Palpatine;7
-ultrasakai405;Enfys Nest;-1
-ultrasakai405;Resistance Hero Finn;-1
-ultrasakai405;Resistance Hero Poe;-1
-ultrasakai405;Ewok Elder;-1
-ultrasakai405;Ewok Scout;-1
-ultrasakai405;Ezra Bridger;0
-ultrasakai405;Fennec Shand;0
-ultrasakai405;Fifth Brother;7
-ultrasakai405;Finn;-1
-ultrasakai405;First Order Executioner;5
-ultrasakai405;First Order Officer;5
-ultrasakai405;First Order SF TIE Pilot;7
-ultrasakai405;TIE Echelon;3*
-ultrasakai405;First Order TIE Pilot;3
-ultrasakai405;First Order Stormtrooper;5
-ultrasakai405;Sith Trooper;7
-ultrasakai405;Ahsoka Tano (Fulcrum);9
-ultrasakai405;Gamorrean Guard;-1
-ultrasakai405;Gar Saxon;-1
-ultrasakai405;Gauntlet Starfighter;7*
-ultrasakai405;General Hux;5
-ultrasakai405;General Kenobi;2
-ultrasakai405;General Syndulla;5
-ultrasakai405;Geonosian Brood Alpha;5
-ultrasakai405;Geonosian Soldier;-1
-ultrasakai405;Geonosian Spy;-1
-ultrasakai405;Sun Fac's Geonosian Starfighter;7*
-ultrasakai405;Geonosian Soldier's Starfighter;7*
-ultrasakai405;Geonosian Spy's Starfighter;7*
-ultrasakai405;Ghost;7*
-ultrasakai405;Grogu & Anzellans;-1
-ultrasakai405;Grand Admiral Thrawn;7
-ultrasakai405;Grand Inquisitor;8
-ultrasakai405;Grand Master Yoda;8
-ultrasakai405;Grand Moff Tarkin;-1
-ultrasakai405;Great Mothers;7
-ultrasakai405;Greedo;-1
-ultrasakai405;Greef Karga;0
-ultrasakai405;General Grievous;1
-ultrasakai405;Gungan Phalanx;5
-ultrasakai405;Han Solo;-1
-ultrasakai405;Hera Syndulla;0
-ultrasakai405;Hermit Yoda;0
-ultrasakai405;HK-47;-1
-ultrasakai405;Hondo Ohnaka;5
-ultrasakai405;Captain Han Solo;-1
-ultrasakai405;Rebel Officer Leia Organa;-1
-ultrasakai405;Hoth Rebel Scout;-1
-ultrasakai405;Hoth Rebel Soldier;-1
-ultrasakai405;Hound's Tooth;7*
-ultrasakai405;Mob Enforcer;-1
-ultrasakai405;Hunter (Mercenary);5
-ultrasakai405;Huyang;0
-ultrasakai405;Iden Versio;-1
-ultrasakai405;IG-11;0
-ultrasakai405;IG-12 & Grogu;5
-ultrasakai405;IG-2000;7*
-ultrasakai405;IG-86 Sentinel Droid;-1
-ultrasakai405;IG-88;2
-ultrasakai405;IG-90;-1
-ultrasakai405;Ima-Gun Di;-1
-ultrasakai405;Imperial Probe Droid;-1
-ultrasakai405;Imperial Super Commando;-1
-ultrasakai405;Inquisitor Barriss;-1
-ultrasakai405;Captain Ithano;-1
-ultrasakai405;Jango Fett;-1
-ultrasakai405;Jar Jar Binks;8
-ultrasakai405;Jawa;-1
-ultrasakai405;Jawa Engineer;-1
-ultrasakai405;Jawa Scavenger;-1
-ultrasakai405;Jaxxon;-1
-ultrasakai405;Jedi Consular;-1
-ultrasakai405;Jedi Knight Guardian;-1
-ultrasakai405;Jedi Knight Revan;-1
-ultrasakai405;Ahsoka Tano's Jedi Starfighter;7*
-ultrasakai405;Anakin's Eta-2 Starfighter;7*
-ultrasakai405;Jedi Consular's Starfighter;7*
-ultrasakai405;Jolee Bindo;-1
-ultrasakai405;Juhani;-1
-ultrasakai405;Jyn Erso;-1
-ultrasakai405;K-2SO;-1
-ultrasakai405;Kanan Jarrus;-1
-ultrasakai405;Kelleran Beq;7
-ultrasakai405;Kit Fisto;-1
-ultrasakai405;Kix;-1
-ultrasakai405;Kleya Marki;0
-ultrasakai405;Krrsantan;1
-ultrasakai405;Kuiil;0
-ultrasakai405;KX Security Droid;-1
-ultrasakai405;Kyle Katarn;-1
-ultrasakai405;Kylo Ren;7
-ultrasakai405;Kylo Ren (Unmasked);7
-ultrasakai405;L3-37;-1
-ultrasakai405;Lobot;-1
-ultrasakai405;Logray;-1
-ultrasakai405;Luke Skywalker (Farmboy);0
-ultrasakai405;Starkiller (Luke Concept);-1
-ultrasakai405;Luminara Unduli;7
-ultrasakai405;Mace Windu;7
-ultrasakai405;Magmatrooper;-1
-ultrasakai405;IG-100 MagnaGuard;1
-ultrasakai405;Major Partagaz;-1
-ultrasakai405;Mara Jade, The Emperor's Hand;0
-ultrasakai405;Mara Jade Skywalker;-1
-ultrasakai405;Marauder;4*
-ultrasakai405;Marrok;7
-ultrasakai405;Master Qui-Gon;-1
-ultrasakai405;Darth Maul;-1
-ultrasakai405;Merrin;-1
-ultrasakai405;MG-100 StarFortress SF-17;2*
-ultrasakai405;Han's Millennium Falcon;7*
-ultrasakai405;Rey's Millennium Falcon;6*
-ultrasakai405;Lando's Millennium Falcon;7*
-ultrasakai405;Mission Vao;-1
-ultrasakai405;Moff Gideon;3
-ultrasakai405;Mon Mothma;-1
-ultrasakai405;Morgan Elsbeth;7
-ultrasakai405;Mother Talzin;-1
-ultrasakai405;Nightsister Acolyte;-1
-ultrasakai405;Nightsister Initiate;-1
-ultrasakai405;Nightsister Spirit;-1
-ultrasakai405;Nightsister Zombie;-1
-ultrasakai405;Night Trooper;-1
-ultrasakai405;Ninth Sister;7
-ultrasakai405;Nute Gunray;-1
-ultrasakai405;Obi-Wan Kenobi (Old Ben);0
-ultrasakai405;Omega (Fugitive);5
-ultrasakai405;CX-2;-1
-ultrasakai405;Outrider;3*
-ultrasakai405;Padawan Obi-Wan;-1
-ultrasakai405;Padawan Sabine Wren;5
-ultrasakai405;Padmé Amidala;-1
-ultrasakai405;Pao;-1
-ultrasakai405;Paploo;-1
-ultrasakai405;Paz Vizsla;-1
-ultrasakai405;Phantom II;7*
-ultrasakai405;Captain Phasma;5
-ultrasakai405;Plo Koon;8
-ultrasakai405;Poe Dameron;-1
-ultrasakai405;Poggle the Lesser;3
-ultrasakai405;Princess Kneesaa;-1
-ultrasakai405;Princess Leia;0
-ultrasakai405;Punishing One;7*
-ultrasakai405;Qi'ra;-1
-ultrasakai405;Quiggold;-1
-ultrasakai405;Qui-Gon Jinn;7
-ultrasakai405;R2-D2;0
-ultrasakai405;R5-D4;-1
-ultrasakai405;Zeb Orrelios (New Republic Pilot);-1
-ultrasakai405;Range Trooper;3
-ultrasakai405;Raven's Claw;5*
-ultrasakai405;Razor Crest;7*
-ultrasakai405;Snowtrooper Commander;-1
-ultrasakai405;Resistance Pilot;-1
-ultrasakai405;Resistance Trooper;-1
-ultrasakai405;Rey (Scavenger);-1
-ultrasakai405;Rey (Jedi Training);0
-ultrasakai405;Rogue One;4*
-ultrasakai405;Rose Tico;-1
-ultrasakai405;Royal Guard;6
-ultrasakai405;Sabine Wren;0
-ultrasakai405;Sana Starros;-1
-ultrasakai405;Savage Opress;-1
-ultrasakai405;Saw Gerrera;0
-ultrasakai405;Scarif Rebel Pathfinder;-1
-ultrasakai405;RC-1262 "Scorch";-1
-ultrasakai405;Scout Trooper;-1
-ultrasakai405;Second Sister;5
-ultrasakai405;Seventh Sister;7
-ultrasakai405;Shaak Ti;7
-ultrasakai405;Shin Hati;7
-ultrasakai405;Shoretrooper;-1
-ultrasakai405;Sith Assassin;-1
-ultrasakai405;B-28 Extinction-class Bomber;2*
-ultrasakai405;Sith Fighter;2*
-ultrasakai405;Scimitar;7*
-ultrasakai405;Sith Marauder;-1
-ultrasakai405;Sith Empire Trooper;-1
-ultrasakai405;Slave I;7*
-ultrasakai405;Veteran Smuggler Chewbacca;-1
-ultrasakai405;Veteran Smuggler Han Solo;3
-ultrasakai405;Snowtrooper;-1
-ultrasakai405;STAP;-1
-ultrasakai405;Stormtrooper;-1
-ultrasakai405;Stormtrooper (Concept);-1
-ultrasakai405;Stormtrooper Han;0
-ultrasakai405;Stormtrooper Luke;-1
-ultrasakai405;Sun Fac;-1
-ultrasakai405;Supreme Leader Kylo Ren;9
-ultrasakai405;T3-M4;-1
-ultrasakai405;Talia;-1
-ultrasakai405;Tarfful;-1
-ultrasakai405;Teebo;-1
-ultrasakai405;The Mandalorian;0
-ultrasakai405;The Mandalorian (Beskar Armor);1
-ultrasakai405;The Ronin;-1
-ultrasakai405;TIE Advanced x1;7*
-ultrasakai405;Imperial TIE Bomber;7*
-ultrasakai405;TIE Defender;5*
-ultrasakai405;First Order TIE Fighter;7*
-ultrasakai405;First Order SF TIE Fighter;7*
-ultrasakai405;Imperial TIE Fighter;7*
-ultrasakai405;TIE Fighter Pilot;5
-ultrasakai405;TIE Reaper;2*
-ultrasakai405;TIE Silencer;6*
-ultrasakai405;Admiral Trench;-1
-ultrasakai405;0-0-0;1
-ultrasakai405;Tusken Chieftain;7
-ultrasakai405;Tusken Warrior;-1
-ultrasakai405;Tusken Raider;-1
-ultrasakai405;Tusken Shaman;-1
-ultrasakai405;Ugnaught;-1
-ultrasakai405;Umbaran Starfighter;7*
-ultrasakai405;Skiff Guard (Lando Calrissian);-1
-ultrasakai405;URoRRuR'R'R;-1
-ultrasakai405;Cassian's U-wing;7*
-ultrasakai405;Bistan's U-wing;7*
-ultrasakai405;Darth Vader;7
-ultrasakai405;Darth Vader (Duel's End);-1
-ultrasakai405;Vane;-1
-ultrasakai405;Temple Guard;-1
-ultrasakai405;General Veers;6
-ultrasakai405;Vel Sartha;-1
-ultrasakai405;Visas Marr;-1
-ultrasakai405;Vulture Droid;4*
-ultrasakai405;Wampa;-1
-ultrasakai405;Wat Tambor;-1
-ultrasakai405;Wedge Antilles;-1
-ultrasakai405;Wicket;-1
-ultrasakai405;Wrecker (Mercenary);5
-ultrasakai405;Xanadu Blood;7*
-ultrasakai405;Poe Dameron's X-wing;7*
-ultrasakai405;Wedge Antilles's X-wing;7*
-ultrasakai405;Biggs Darklighter's X-wing;7*
-ultrasakai405;Resistance X-wing;7*
-ultrasakai405;Yoda & Chewie;-1
-ultrasakai405;Yoda (Dark Side Vision);-1
-ultrasakai405;Vandor Chewbacca;-1
-ultrasakai405;Young Han Solo;-1
-ultrasakai405;Young Lando Calrissian;-1
-ultrasakai405;Rebel Y-wing;7*
-ultrasakai405;Zaalbar;-1
-ultrasakai405;Zam Wesell;-1
-ultrasakai405;Garazeb "Zeb" Orrelios;-1
-ultrasakai405;Zorii Bliss;-1
-ultrasakai405;Zuckuss;-1
-ultrasakai405;Edrio Two Tubes;-1
 Planter;4-LOM;-1
 Planter;50R-T;-1
 Planter;Aayla Secura;-1
@@ -4892,7 +4533,7 @@ Planter;Morgan Elsbeth;7
 Planter;Mother Talzin;-1
 Planter;Nightsister Acolyte;-1
 Planter;Nightsister Initiate;-1
-Planter;Nightsister Spirit;4
+Planter;Nightsister Spirit;5
 Planter;Nightsister Zombie;-1
 Planter;Night Trooper;7
 Planter;Ninth Sister;7
@@ -4953,7 +4594,7 @@ Planter;Mark VI Interceptor;2*
 Planter;Sith Empire Trooper;-1
 Planter;Slave I;7*
 Planter;Veteran Smuggler Chewbacca;-1
-Planter;Veteran Smuggler Han Solo;2
+Planter;Veteran Smuggler Han Solo;3
 Planter;Snowtrooper;-1
 Planter;STAP;-1
 Planter;Starkiller;4
@@ -4994,7 +4635,7 @@ Planter;URoRRuR'R'R;4
 Planter;Cassian's U-wing;7*
 Planter;Bistan's U-wing;7*
 Planter;Darth Vader;7
-Planter;Darth Vader (Duel's End);-1
+Planter;Darth Vader (Duel's End);1
 Planter;Vane;-1
 Planter;Temple Guard;6
 Planter;General Veers;3
@@ -5861,7 +5502,7 @@ petardek;Clone Sergeant - Phase I;-1
 petardek;Clone Wars Chewbacca;-1
 petardek;Colonel Starck;3
 petardek;Commander Luke Skywalker;6
-petardek;Kylo Ren's Command Shuttle;3*
+petardek;Kylo Ren's Command Shuttle;4*
 petardek;Coruscant Underworld Police;-1
 petardek;Count Dooku;6
 petardek;Crosshair (Scarred);-1
@@ -6023,7 +5664,7 @@ petardek;Nute Gunray;-1
 petardek;Obi-Wan Kenobi (Old Ben);5
 petardek;Omega (Fugitive);-1
 petardek;CX-2;5
-petardek;Outrider;5*
+petardek;Outrider;6*
 petardek;Padawan Obi-Wan;7
 petardek;Padawan Sabine Wren;3
 petardek;Padmé Amidala;-1
@@ -6083,7 +5724,7 @@ petardek;Stormtrooper;-1
 petardek;Stormtrooper (Concept);-1
 petardek;Stormtrooper Han;0
 petardek;Stormtrooper Luke;-1
-petardek;Sun Fac;-1
+petardek;Sun Fac;0
 petardek;T3-M4;-1
 petardek;Talia;-1
 petardek;Tarfful;-1
@@ -6364,7 +6005,7 @@ Dark Poohaty;Kelleran Beq;8
 Dark Poohaty;Ki-Adi-Mundi;-1
 Dark Poohaty;Kit Fisto;-1
 Dark Poohaty;Kix;6
-Dark Poohaty;Kleya Marki;3
+Dark Poohaty;Kleya Marki;5
 Dark Poohaty;Krrsantan;5
 Dark Poohaty;Kuiil;-1
 Dark Poohaty;KX Security Droid;7
@@ -7188,7 +6829,7 @@ Maulus;Vane;-1
 Maulus;Temple Guard;5
 Maulus;General Veers;3
 Maulus;Vel Sartha;-1
-Maulus;Visas Marr;3
+Maulus;Visas Marr;5
 Maulus;Vulture Droid;6*
 Maulus;Wampa;5
 Maulus;Wat Tambor;7
@@ -7274,7 +6915,7 @@ kim0ra;Captain Rex;7
 kim0ra;Captain Silvo;-1
 kim0ra;Captain Tarpals;6
 kim0ra;Cara Dune;0
-kim0ra;Captain Carson Teva;0
+kim0ra;Captain Carson Teva;4
 kim0ra;Cassian Andor;-1
 kim0ra;Cassian Andor (Undercover);0
 kim0ra;CC-2224 "Cody";1
@@ -7288,7 +6929,7 @@ kim0ra;Cinta Kaz;0
 kim0ra;Clone Sergeant - Phase I;-1
 kim0ra;Clone Wars Chewbacca;-1
 kim0ra;Colonel Starck;3
-kim0ra;Comeuppance;2*
+kim0ra;Comeuppance;3*
 kim0ra;Commander Luke Skywalker;5
 kim0ra;Kylo Ren's Command Shuttle;4*
 kim0ra;Coruscant Underworld Police;-1
@@ -7526,7 +7167,7 @@ kim0ra;Tusken Raider;-1
 kim0ra;Tusken Shaman;-1
 kim0ra;Ugnaught;-1
 kim0ra;Umbaran Starfighter;7*
-kim0ra;Skiff Guard (Lando Calrissian);-1
+kim0ra;Skiff Guard (Lando Calrissian);5
 kim0ra;URoRRuR'R'R;-1
 kim0ra;Cassian's U-wing;7*
 kim0ra;Bistan's U-wing;7*
@@ -7994,7 +7635,7 @@ duffy;Boss Nass;5
 duffy;Boushh (Leia Organa);8
 duffy;Brutus;5
 duffy;BT-1;7
-duffy;Rebel B-wing;5*
+duffy;Rebel B-wing;7*
 duffy;Threepio & Chewie;7
 duffy;C-3PO;7
 duffy;Cad Bane;7
@@ -8015,7 +7656,7 @@ duffy;Captain Enoch;5
 duffy;Captain Rex;7
 duffy;Captain Silvo;6
 duffy;Captain Tarpals;5
-duffy;Cara Dune;5
+duffy;Cara Dune;6
 duffy;Captain Carson Teva;3
 duffy;Carth Onasi;7
 duffy;Cassian Andor;7
@@ -8173,7 +7814,7 @@ duffy;Kleya Marki;3
 duffy;Krrsantan;8
 duffy;Kuiil;5
 duffy;KX Security Droid;3
-duffy;Kyle Katarn;5
+duffy;Kyle Katarn;6
 duffy;Kylo Ren;7
 duffy;Kylo Ren (Unmasked);7
 duffy;L3-37;7
@@ -8239,7 +7880,7 @@ duffy;R5-D4;3
 duffy;Rotta the Hutt;0
 duffy;Zeb Orrelios (New Republic Pilot);2
 duffy;Range Trooper;9
-duffy;Raven's Claw;6*
+duffy;Raven's Claw;7*
 duffy;Razor Crest;7*
 duffy;Snowtrooper Commander;-1
 duffy;Resistance Pilot;7
@@ -8689,7 +8330,7 @@ JediOutcast;Stormtrooper;1
 JediOutcast;Stormtrooper (Concept);-1
 JediOutcast;Stormtrooper Han;0
 JediOutcast;Stormtrooper Luke;-1
-JediOutcast;The Stranger;4
+JediOutcast;The Stranger;5
 JediOutcast;Sun Fac;3
 JediOutcast;Supreme Leader Kylo Ren;7
 JediOutcast;T3-M4;7
@@ -8769,7 +8410,7 @@ Tazz;CC-1119 "Appo";7
 Tazz;Clone Sergeant's ARC-170;7*
 Tazz;Rex's ARC-170;7*
 Tazz;ARC Trooper;8
-Tazz;The Armorer;3
+Tazz;The Armorer;4
 Tazz;Asajj Ventress (Dark Disciple);-1
 Tazz;Asajj Ventress;5
 Tazz;Aurra Sing;-1
@@ -11294,7 +10935,7 @@ MisUszatek;Snowtrooper;-1
 MisUszatek;Starkiller;8
 MisUszatek;Stormtrooper;-1
 MisUszatek;Stormtrooper (Concept);-1
-MisUszatek;Stormtrooper Han;-1
+MisUszatek;Stormtrooper Han;0
 MisUszatek;Stormtrooper Luke;4
 MisUszatek;The Stranger;9
 MisUszatek;Sun Fac;-1
@@ -11329,7 +10970,7 @@ MisUszatek;URoRRuR'R'R;-1
 MisUszatek;Cassian's U-wing;7*
 MisUszatek;Bistan's U-wing;7*
 MisUszatek;Darth Vader;7
-MisUszatek;Darth Vader (Duel's End);5
+MisUszatek;Darth Vader (Duel's End);6
 MisUszatek;Temple Guard;-1
 MisUszatek;General Veers;5
 MisUszatek;Vel Sartha;2
@@ -12201,7 +11842,7 @@ Majkeloo;Rey (Dark Side Vision);7
 Majkeloo;Dark Trooper;1
 Majkeloo;Darth Jar Jar;4
 Majkeloo;Darth Malak;5
-Majkeloo;Darth Malgus;-1
+Majkeloo;Darth Malgus;6
 Majkeloo;Darth Nihilus;5
 Majkeloo;Darth Revan;6
 Majkeloo;Darth Sidious;5
@@ -12736,7 +12377,7 @@ krapciu;Nute Gunray;1
 krapciu;Obi-Wan Kenobi (Old Ben);5
 krapciu;CX-2;-1
 krapciu;Outrider;7*
-krapciu;Padawan Obi-Wan;8
+krapciu;Padawan Obi-Wan;9
 krapciu;Padawan Sabine Wren;6
 krapciu;Padmé Amidala;5
 krapciu;Pao;6
@@ -13345,7 +12986,7 @@ Boro;Darth Traya;-1
 Boro;Dash Rendar;7
 Boro;Dathcha;7
 Boro;Death Trooper;-1
-Boro;Death Trooper (Peridea);6
+Boro;Death Trooper (Peridea);7
 Boro;Dedra Meero;-1
 Boro;Dengar;6
 Boro;Depa Billaba;-1
@@ -13425,6 +13066,7 @@ Boro;Imperial Super Commando;-1
 Boro;Inquisitor Barriss;-1
 Boro;Captain Ithano;-1
 Boro;Jango Fett;0
+Boro;Jar Jar Binks;-1
 Boro;Jawa;7
 Boro;Jawa Engineer;7
 Boro;Jawa Scavenger;7
@@ -13595,7 +13237,6 @@ Boro;Zam Wesell;5
 Boro;Garazeb "Zeb" Orrelios;3
 Boro;Zorii Bliss;-1
 Boro;Zuckuss;1
-Boro;Jar Jar Binks;-1
 DAster;4-LOM;5
 DAster;50R-T;7
 DAster;Aayla Secura;5
@@ -13721,7 +13362,7 @@ DAster;Resistance Hero Poe;7
 DAster;Ewok Elder;2
 DAster;Ewok Scout;-1
 DAster;Ezra Bridger;5
-DAster;Ezra Bridger (Exile);6
+DAster;Ezra Bridger (Exile);7
 DAster;Fennec Shand;8
 DAster;Fifth Brother;5
 DAster;Finn;7
@@ -14336,402 +13977,6 @@ razowiec;Zam Wesell;5
 razowiec;Garazeb "Zeb" Orrelios;4
 razowiec;Zorii Bliss;-1
 razowiec;Zuckuss;0
-Tuln;4-LOM;5
-Tuln;50R-T;1
-Tuln;Aayla Secura;3
-Tuln;Adelphi Ranger;1
-Tuln;Lando Calrissian;5
-Tuln;Admiral Ackbar;3
-Tuln;Admiral Piett;9
-Tuln;Admiral Raddus;9
-Tuln;Ahsoka Tano (Snips);9
-Tuln;Amilyn Holdo;5
-Tuln;Jedi Knight Anakin;7
-Tuln;CC-1119 "Appo";10
-Tuln;Clone Sergeant's ARC-170;7*
-Tuln;Rex's ARC-170;5*
-Tuln;ARC Trooper;8
-Tuln;The Armorer;5
-Tuln;Asajj Ventress (Dark Disciple);-1
-Tuln;Asajj Ventress;5
-Tuln;Aurra Sing;6
-Tuln;B1 Battle Droid;3
-Tuln;Mercenary Guard Droid (B1);1
-Tuln;B2 Super Battle Droid;3
-Tuln;Echo;6
-Tuln;Hunter;5
-Tuln;Omega;5
-Tuln;Tech;5
-Tuln;Wrecker;5
-Tuln;Barriss Offee;5
-Tuln;Bastila Shan;3
-Tuln;Bastila Shan (Fallen);3
-Tuln;Batcher;-1
-Tuln;Baylan Skoll;-1
-Tuln;Baze Malbus;5
-Tuln;BB-8;7
-Tuln;Ben Solo;7
-Tuln;Biggs Darklighter;5
-Tuln;Colonel Ward;6
-Tuln;Bistan;5
-Tuln;Plo Koon's Jedi Starfighter;7*
-Tuln;Boba Fett;8
-Tuln;Boba Fett, Scion of Jango;7
-Tuln;Bodhi Rook;5
-Tuln;Bo-Katan Kryze;5
-Tuln;Gungan Boomadier;6
-Tuln;Bossk;8
-Tuln;Boss Nass;6
-Tuln;Boushh (Leia Organa);7
-Tuln;Brutus;7
-Tuln;BT-1;7
-Tuln;Rebel B-wing;4*
-Tuln;Threepio & Chewie;7
-Tuln;C-3PO;7
-Tuln;Cad Bane;5
-Tuln;Cal Kestis;7
-Tuln;Canderous Ordo;3
-Tuln;Chimaera;7*
-Tuln;Executor;5*
-Tuln;Finalizer;7*
-Tuln;Endurance;7*
-Tuln;Malevolence;7*
-Tuln;Home One;7*
-Tuln;Negotiator;7*
-Tuln;Profundity;7*
-Tuln;Raddus;7*
-Tuln;Executrix;7*
-Tuln;Captain Drogan;7
-Tuln;Captain Enoch;7
-Tuln;Captain Rex;7
-Tuln;Captain Silvo;7
-Tuln;Captain Tarpals;6
-Tuln;Cara Dune;5
-Tuln;Captain Carson Teva;6
-Tuln;Carth Onasi;7
-Tuln;Cassian Andor;8
-Tuln;CC-2224 "Cody";5
-Tuln;Cere Junda;5
-Tuln;Chewbacca;6
-Tuln;Chief Chirpa;3
-Tuln;Chief Nebit;3
-Tuln;Chirrut Îmwe;5
-Tuln;Chopper;1
-Tuln;Cinta Kaz;-1
-Tuln;Clone Sergeant - Phase I;5
-Tuln;Clone Wars Chewbacca;-1
-Tuln;Cobb Vanth;-1
-Tuln;Colonel Starck;9
-Tuln;Commander Ahsoka Tano;9
-Tuln;Commander Luke Skywalker;7
-Tuln;Kylo Ren's Command Shuttle;7*
-Tuln;Coruscant Underworld Police;9
-Tuln;Count Dooku;8
-Tuln;Crosshair (Scarred);-1
-Tuln;CT-21-0408 "Echo";8
-Tuln;CT-5555 "Fives";8
-Tuln;CT-7567 "Rex";8
-Tuln;Old Daka;3
-Tuln;Rey (Dark Side Vision);7
-Tuln;Dark Trooper;9
-Tuln;Darth Bane;8
-Tuln;Darth Jar Jar;4
-Tuln;Darth Malgus;-1
-Tuln;Darth Nihilus;5
-Tuln;Darth Revan;1
-Tuln;Darth Sidious;7
-Tuln;Darth Sion;5
-Tuln;Darth Talon;5
-Tuln;Darth Traya;5
-Tuln;Dash Rendar;7
-Tuln;Dathcha;3
-Tuln;Death Trooper;9
-Tuln;Death Trooper (Peridea);7
-Tuln;Dedra Meero;-1
-Tuln;Dengar;5
-Tuln;Depa Billaba;5
-Tuln;Director Krennic;5
-Tuln;Disguised Clone Trooper;10
-Tuln;Doctor Aphra;7
-Tuln;Droideka;3
-Tuln;Ebon Hawk;7*
-Tuln;Edrio Two Tubes;-1
-Tuln;Eeth Koth;5
-Tuln;Eighth Brother;7
-Tuln;Embo;8
-Tuln;Emperor Palpatine;7
-Tuln;Enfys Nest;5
-Tuln;Resistance Hero Finn;7
-Tuln;Resistance Hero Poe;7
-Tuln;Ewok Elder;3
-Tuln;Ewok Scout;-1
-Tuln;Ezra Bridger;6
-Tuln;Ezra Bridger (Exile);10
-Tuln;Fennec Shand;7
-Tuln;Fifth Brother;7
-Tuln;Finn;7
-Tuln;First Order Executioner;5
-Tuln;First Order Officer;5
-Tuln;First Order SF TIE Pilot;3
-Tuln;First Order TIE Pilot;5
-Tuln;First Order Stormtrooper;6
-Tuln;Sith Trooper;6
-Tuln;Ahsoka Tano (Fulcrum);9
-Tuln;Fury-class Interceptor;7*
-Tuln;Gamorrean Guard;5
-Tuln;Gar Saxon;1
-Tuln;Gauntlet Starfighter;6*
-Tuln;General Hux;6
-Tuln;General Kenobi;9
-Tuln;General Skywalker;9
-Tuln;General Syndulla;5
-Tuln;Geonosian Brood Alpha;6
-Tuln;Geonosian Soldier;3
-Tuln;Geonosian Spy;5
-Tuln;Sun Fac's Geonosian Starfighter;7*
-Tuln;Geonosian Soldier's Starfighter;7*
-Tuln;Geonosian Spy's Starfighter;7*
-Tuln;Ghost;7*
-Tuln;Ahsoka Tano;7
-Tuln;Pirate King Hondo Ohnaka;9
-Tuln;Leia Organa;9
-Tuln;Rey;10
-Tuln;Grogu & Anzellans;6
-Tuln;Grand Admiral Thrawn;7
-Tuln;Grand Inquisitor;7
-Tuln;Jedi Master Luke Skywalker;10
-Tuln;Grand Master Yoda;8
-Tuln;Grand Moff Tarkin;8
-Tuln;Great Mothers;7
-Tuln;Greedo;6
-Tuln;Greef Karga;5
-Tuln;General Grievous;7
-Tuln;Gungan Phalanx;6
-Tuln;Han Solo;8
-Tuln;Hera Syndulla;5
-Tuln;Hermit Yoda;7
-Tuln;HK-47;3
-Tuln;Hondo Ohnaka;9
-Tuln;Captain Han Solo;5
-Tuln;Rebel Officer Leia Organa;5
-Tuln;Hoth Rebel Scout;-1
-Tuln;Hoth Rebel Soldier;-1
-Tuln;Hound's Tooth;7*
-Tuln;Mob Enforcer;5
-Tuln;Hunter (Mercenary);-1
-Tuln;Huyang;7
-Tuln;Iden Versio;9
-Tuln;IG-11;5
-Tuln;IG-12 & Grogu;5
-Tuln;IG-2000;7*
-Tuln;IG-86 Sentinel Droid;1
-Tuln;IG-88;5
-Tuln;IG-90;-1
-Tuln;Ima-Gun Di;-1
-Tuln;Imperial Probe Droid;5
-Tuln;Imperial Super Commando;-1
-Tuln;Inquisitor Barriss;-1
-Tuln;Captain Ithano;6
-Tuln;Jabba the Hutt;10
-Tuln;Jango Fett;7
-Tuln;Jar Jar Binks;6
-Tuln;Jawa;3
-Tuln;Jawa Engineer;3
-Tuln;Jawa Scavenger;3
-Tuln;Jaxxon;1
-Tuln;Jedi Knight Cal Kestis;7
-Tuln;Jedi Consular;-1
-Tuln;Jedi Knight Guardian;-1
-Tuln;Jedi Knight Luke Skywalker;7
-Tuln;Jedi Knight Revan;8
-Tuln;Jedi Master Kenobi;8
-Tuln;Ahsoka Tano's Jedi Starfighter;7*
-Tuln;Anakin's Eta-2 Starfighter;7*
-Tuln;Jedi Consular's Starfighter;7*
-Tuln;Jocasta Nu;-1
-Tuln;Jolee Bindo;3
-Tuln;Juhani;3
-Tuln;Jyn Erso;6
-Tuln;K-2SO;1
-Tuln;Kanan Jarrus;3
-Tuln;Kelleran Beq;1
-Tuln;Kit Fisto;5
-Tuln;Kix;6
-Tuln;Kleya Marki;-1
-Tuln;Krrsantan;7
-Tuln;Kuiil;5
-Tuln;KX Security Droid;1
-Tuln;Kyle Katarn;1
-Tuln;Kylo Ren;7
-Tuln;Kylo Ren (Unmasked);7
-Tuln;L3-37;7
-Tuln;Leia (Jedi Training);8
-Tuln;Lobot;3
-Tuln;Logray;3
-Tuln;Lord Vader;10
-Tuln;Luke Skywalker (Farmboy);1
-Tuln;Starkiller (Luke Concept);1
-Tuln;Luminara Unduli;5
-Tuln;Luthen Rael;-1
-Tuln;Mace Windu;7
-Tuln;Magmatrooper;9
-Tuln;IG-100 MagnaGuard;5
-Tuln;Major Partagaz;0
-Tuln;Mara Jade, The Emperor's Hand;3
-Tuln;Mara Jade Skywalker;1
-Tuln;Marauder;7*
-Tuln;Marrok;7
-Tuln;Master Qui-Gon;6
-Tuln;Darth Maul;7
-Tuln;Maul;-1
-Tuln;Merrin;-1
-Tuln;MG-100 StarFortress SF-17;2*
-Tuln;Han's Millennium Falcon;7*
-Tuln;Rey's Millennium Falcon;7*
-Tuln;Lando's Millennium Falcon;7*
-Tuln;Mission Vao;3
-Tuln;Moff Gideon;9
-Tuln;Dark Trooper Moff Gideon;-1
-Tuln;Mon Mothma;5
-Tuln;Morgan Elsbeth;7
-Tuln;Mother Talzin;3
-Tuln;Nightsister Acolyte;3
-Tuln;Nightsister Initiate;3
-Tuln;Nightsister Spirit;7
-Tuln;Nightsister Zombie;3
-Tuln;Night Trooper;7
-Tuln;Ninth Sister;7
-Tuln;Nute Gunray;8
-Tuln;Obi-Wan Kenobi (Old Ben);5
-Tuln;Omega (Fugitive);1
-Tuln;CX-2;10
-Tuln;Outrider;7*
-Tuln;Padawan Obi-Wan;6
-Tuln;Padawan Sabine Wren;7
-Tuln;Padmé Amidala;8
-Tuln;Pao;-1
-Tuln;Paploo;3
-Tuln;Paz Vizsla;5
-Tuln;Phantom II;7*
-Tuln;Captain Phasma;5
-Tuln;Plo Koon;8
-Tuln;Poe Dameron;7
-Tuln;Poggle the Lesser;4
-Tuln;Princess Kneesaa;7
-Tuln;Princess Leia;5
-Tuln;Punishing One;7*
-Tuln;Qi'ra;5
-Tuln;Queen Amidala;6
-Tuln;Quiggold;6
-Tuln;Qui-Gon Jinn;6
-Tuln;R2-D2;8
-Tuln;R5-D4;6
-Tuln;Rotta the Hutt;4
-Tuln;Zeb Orrelios (New Republic Pilot);6
-Tuln;Range Trooper;9
-Tuln;Raven's Claw;7*
-Tuln;Razor Crest;7*
-Tuln;Snowtrooper Commander;6
-Tuln;Resistance Pilot;7
-Tuln;Resistance Trooper;5
-Tuln;Rey (Scavenger);8
-Tuln;Rey (Jedi Training);7
-Tuln;Rogue One;7*
-Tuln;Rose Tico;7
-Tuln;Royal Guard;5
-Tuln;Sabine Wren;1
-Tuln;Sana Starros;7
-Tuln;Savage Opress;-1
-Tuln;Saw Gerrera;-1
-Tuln;Scarif Rebel Pathfinder;-1
-Tuln;RC-1262 "Scorch";10
-Tuln;Scout Trooper;9
-Tuln;Scythe;7*
-Tuln;Second Sister;7
-Tuln;Seventh Sister;7
-Tuln;Shaak Ti;7
-Tuln;Shin Hati;7
-Tuln;Shoretrooper;9
-Tuln;Sith Assassin;-1
-Tuln;B-28 Extinction-class Bomber;3*
-Tuln;Scimitar;6*
-Tuln;Sith Marauder;7
-Tuln;Sith Eternal Emperor;7
-Tuln;Sith Empire Trooper;1
-Tuln;Slave I;7*
-Tuln;SM-33;-1
-Tuln;Veteran Smuggler Chewbacca;7
-Tuln;Veteran Smuggler Han Solo;5
-Tuln;Snowtrooper;9
-Tuln;STAP;3
-Tuln;Stormtrooper;9
-Tuln;Stormtrooper (Concept);1
-Tuln;Stormtrooper Han;1
-Tuln;Stormtrooper Luke;-1
-Tuln;Sun Fac;3
-Tuln;Supreme Leader Kylo Ren;9
-Tuln;T3-M4;7
-Tuln;Talia;3
-Tuln;Tarfful;-1
-Tuln;Taron Malicos;-1
-Tuln;Teebo;3
-Tuln;The Mandalorian;5
-Tuln;The Mandalorian (Beskar Armor);9
-Tuln;The Ronin;4
-Tuln;Third Sister;7
-Tuln;TIE Advanced x1;7*
-Tuln;Imperial TIE Bomber;7*
-Tuln;TIE Dagger;4*
-Tuln;TIE Defender;2*
-Tuln;First Order TIE Fighter;7*
-Tuln;First Order SF TIE Fighter;7*
-Tuln;Imperial TIE Fighter;7*
-Tuln;TIE Fighter Pilot;5
-Tuln;TIE/IN Interceptor Prototype;6*
-Tuln;TIE Reaper;2*
-Tuln;TIE Silencer;7*
-Tuln;Admiral Trench;-1
-Tuln;0-0-0;7
-Tuln;Tusken Chieftain;5
-Tuln;Tusken Warrior;5
-Tuln;Tusken Raider;8
-Tuln;Tusken Shaman;5
-Tuln;Ugnaught;-1
-Tuln;Umbaran Starfighter;7*
-Tuln;Skiff Guard (Lando Calrissian);6
-Tuln;URoRRuR'R'R;5
-Tuln;Cassian's U-wing;7*
-Tuln;Bistan's U-wing;7*
-Tuln;Darth Vader;7
-Tuln;Darth Vader (Duel's End);-1
-Tuln;Vane;7
-Tuln;Temple Guard;5
-Tuln;General Veers;9
-Tuln;Vel Sartha;-1
-Tuln;Visas Marr;1
-Tuln;Vulture Droid;5*
-Tuln;Wampa;5
-Tuln;Wat Tambor;7
-Tuln;Wedge Antilles;5
-Tuln;Wicket;3
-Tuln;Wrecker (Mercenary);-1
-Tuln;Xanadu Blood;7*
-Tuln;Poe Dameron's X-wing;7*
-Tuln;Wedge Antilles's X-wing;7*
-Tuln;Biggs Darklighter's X-wing;7*
-Tuln;Resistance X-wing;7*
-Tuln;Yoda & Chewie;-1
-Tuln;Yoda (Dark Side Vision);4
-Tuln;Vandor Chewbacca;5
-Tuln;Young Han Solo;-1
-Tuln;Young Lando Calrissian;7
-Tuln;BTL-B Y-wing Starfighter;7*
-Tuln;Rebel Y-wing;7*
-Tuln;Zaalbar;3
-Tuln;Zam Wesell;8
-Tuln;Garazeb "Zeb" Orrelios;1
-Tuln;Zorii Bliss;7
-Tuln;Zuckuss;5
 Adison;4-LOM;5
 Adison;50R-T;8
 Adison;Aayla Secura;5
@@ -14877,7 +14122,7 @@ Adison;Sith Trooper;8
 Adison;Ahsoka Tano (Fulcrum);9
 Adison;Fury-class Interceptor;7*
 Adison;Gamorrean Guard;8
-Adison;Gar Saxon;-1
+Adison;Gar Saxon;3
 Adison;Gauntlet Starfighter;7*
 Adison;General Hux;5
 Adison;General Kenobi;9
@@ -14921,14 +14166,14 @@ Adison;Huyang;7
 Adison;Hyena Bomber;7*
 Adison;Iden Versio;9
 Adison;IG-11;5
-Adison;IG-12 & Grogu;-1
+Adison;IG-12 & Grogu;6
 Adison;IG-2000;7*
 Adison;IG-86 Sentinel Droid;-1
 Adison;IG-88;8
-Adison;IG-90;-1
+Adison;IG-90;6
 Adison;Ima-Gun Di;-1
 Adison;Imperial Probe Droid;5
-Adison;Imperial Super Commando;-1
+Adison;Imperial Super Commando;1
 Adison;Captain Ithano;6
 Adison;Jabba the Hutt;8
 Adison;Jango Fett;7
@@ -15008,7 +14253,7 @@ Adison;Padawan Sabine Wren;7
 Adison;Padmé Amidala;8
 Adison;Pao;8
 Adison;Paploo;9
-Adison;Paz Vizsla;-1
+Adison;Paz Vizsla;0
 Adison;Phantom II;7*
 Adison;Captain Phasma;5
 Adison;Plo Koon;8
@@ -15316,7 +14561,7 @@ Kylo2Win;IG-12 & Grogu;-1
 Kylo2Win;IG-2000;7*
 Kylo2Win;IG-86 Sentinel Droid;-1
 Kylo2Win;IG-88;5
-Kylo2Win;IG-90;-1
+Kylo2Win;IG-90;3
 Kylo2Win;Ima-Gun Di;-1
 Kylo2Win;Imperial Probe Droid;-1
 Kylo2Win;Imperial Super Commando;-1
@@ -15935,7 +15180,7 @@ Chodek;Baylan Skoll;7
 Chodek;Baze Malbus;7
 Chodek;BB-8;7
 Chodek;Biggs Darklighter;3
-Chodek;Colonel Ward;1
+Chodek;Colonel Ward;4
 Chodek;Bistan;7
 Chodek;Plo Koon's Jedi Starfighter;7*
 Chodek;Boba Fett;8
@@ -16053,7 +15298,7 @@ Chodek;Geonosian Spy's Starfighter;7*
 Chodek;Ghost;7*
 Chodek;Leia Organa;7
 Chodek;Rey;10
-Chodek;Grogu & Anzellans;-1
+Chodek;Grogu & Anzellans;5
 Chodek;Grand Admiral Thrawn;7
 Chodek;Grand Inquisitor;7
 Chodek;Jedi Master Luke Skywalker;7
@@ -16177,7 +15422,7 @@ Chodek;Qi'ra;6
 Chodek;Quiggold;5
 Chodek;Qui-Gon Jinn;5
 Chodek;R2-D2;8
-Chodek;R5-D4;1
+Chodek;R5-D4;5
 Chodek;Rotta the Hutt;4
 Chodek;Zeb Orrelios (New Republic Pilot);6
 Chodek;Range Trooper;9
@@ -16410,7 +15655,7 @@ Slawol2021;Eeth Koth;5
 Slawol2021;Eighth Brother;8
 Slawol2021;Embo;8
 Slawol2021;Emperor Palpatine;7
-Slawol2021;Emperor's Shuttle;6*
+Slawol2021;Emperor's Shuttle;7*
 Slawol2021;Enfys Nest;5
 Slawol2021;Resistance Hero Finn;6
 Slawol2021;Resistance Hero Poe;6
@@ -16586,7 +15831,7 @@ Slawol2021;R5-D4;9
 Slawol2021;Rotta the Hutt;10
 Slawol2021;Zeb Orrelios (New Republic Pilot);9
 Slawol2021;Range Trooper;9
-Slawol2021;Raven's Claw;6*
+Slawol2021;Raven's Claw;7*
 Slawol2021;Razor Crest;7*
 Slawol2021;Snowtrooper Commander;8
 Slawol2021;Resistance Pilot;7
@@ -16694,6 +15939,7 @@ Slawol2021;Garazeb "Zeb" Orrelios;8
 Slawol2021;Zorii Bliss;6
 Slawol2021;Zuckuss;6
 Slawol2021;Leia (Jedi Training);7
+Slawol2021;Pirate King Hondo Ohnaka;6
 Knursien;4-LOM;-1
 Knursien;Aayla Secura;5
 Knursien;Adelphi Ranger;-1
@@ -17740,6 +16986,7 @@ lipton;Zam Wesell;-1
 lipton;Garazeb "Zeb" Orrelios;-1
 lipton;Zorii Bliss;-1
 lipton;Zuckuss;5
+lipton;Jedi Knight Cal Kestis;-1
 OwcaNaSterydach;50R-T;-1
 OwcaNaSterydach;Aayla Secura;3
 OwcaNaSterydach;Adelphi Ranger;-1
@@ -18084,7 +17331,7 @@ OwcaNaSterydach;Zaalbar;-1
 OwcaNaSterydach;Zam Wesell;7
 OwcaNaSterydach;Garazeb "Zeb" Orrelios;-1
 OwcaNaSterydach;Zorii Bliss;-1
-OwcaNaSterydach;Lord Vader;5
+OwcaNaSterydach;Lord Vader;8
 panterKILLER;4-LOM;5
 panterKILLER;50R-T;5
 panterKILLER;Aayla Secura;3
@@ -18120,7 +17367,7 @@ panterKILLER;Baze Malbus;-1
 panterKILLER;BB-8;7
 panterKILLER;Ben Solo;7
 panterKILLER;Biggs Darklighter;5
-panterKILLER;Colonel Ward;4
+panterKILLER;Colonel Ward;5
 panterKILLER;Bistan;-1
 panterKILLER;Plo Koon's Jedi Starfighter;7*
 panterKILLER;Boba Fett;8
@@ -18134,7 +17381,7 @@ panterKILLER;Boushh (Leia Organa);5
 panterKILLER;Brutus;7
 panterKILLER;BT-1;-1
 panterKILLER;Rebel B-wing;4*
-panterKILLER;Threepio & Chewie;3
+panterKILLER;Threepio & Chewie;5
 panterKILLER;C-3PO;7
 panterKILLER;Cad Bane;5
 panterKILLER;Cal Kestis;-1
@@ -18160,7 +17407,7 @@ panterKILLER;Cassian Andor;-1
 panterKILLER;Cassian Andor (Undercover);0
 panterKILLER;CC-2224 "Cody";5
 panterKILLER;Cere Junda;-1
-panterKILLER;Chewbacca;3
+panterKILLER;Chewbacca;6
 panterKILLER;Chief Chirpa;-1
 panterKILLER;Chief Nebit;-1
 panterKILLER;Chirrut Îmwe;5
@@ -18345,7 +17592,7 @@ panterKILLER;Nightsister Zombie;3
 panterKILLER;Night Trooper;7
 panterKILLER;Ninth Sister;0
 panterKILLER;Nute Gunray;-1
-panterKILLER;Obi-Wan Kenobi (Old Ben);0
+panterKILLER;Obi-Wan Kenobi (Old Ben);5
 panterKILLER;Omega (Fugitive);-1
 panterKILLER;CX-2;-1
 panterKILLER;Outrider;7*
@@ -18367,7 +17614,7 @@ panterKILLER;Qi'ra;-1
 panterKILLER;Queen Amidala;5
 panterKILLER;Quiggold;5
 panterKILLER;Qui-Gon Jinn;3
-panterKILLER;R2-D2;0
+panterKILLER;R2-D2;7
 panterKILLER;R5-D4;5
 panterKILLER;Rotta the Hutt;2
 panterKILLER;Zeb Orrelios (New Republic Pilot);6
@@ -18420,7 +17667,7 @@ panterKILLER;Taron Malicos;-1
 panterKILLER;Teebo;-1
 panterKILLER;The Mandalorian;0
 panterKILLER;The Mandalorian (Beskar Armor);10
-panterKILLER;The Ronin;4
+panterKILLER;The Ronin;5
 panterKILLER;TIE Advanced x1;7*
 panterKILLER;Imperial TIE Bomber;7*
 panterKILLER;TIE Dagger;7*
@@ -18445,7 +17692,7 @@ panterKILLER;URoRRuR'R'R;5
 panterKILLER;Cassian's U-wing;7*
 panterKILLER;Bistan's U-wing;7*
 panterKILLER;Darth Vader;7
-panterKILLER;Darth Vader (Duel's End);4
+panterKILLER;Darth Vader (Duel's End);5
 panterKILLER;Vane;7
 panterKILLER;Temple Guard;-1
 panterKILLER;General Veers;5
@@ -18474,370 +17721,392 @@ panterKILLER;Zam Wesell;-1
 panterKILLER;Garazeb "Zeb" Orrelios;5
 panterKILLER;Zorii Bliss;3
 panterKILLER;Zuckuss;5
-Severus Bell;4-LOM;-1
-Severus Bell;50R-T;1
-Severus Bell;Aayla Secura;5
-Severus Bell;Adelphi Ranger;-1
-Severus Bell;Lando Calrissian;5
-Severus Bell;Admiral Ackbar;0
-Severus Bell;Admiral Piett;5
-Severus Bell;Admiral Raddus;9
-Severus Bell;Ahsoka Tano (Snips);9
-Severus Bell;Jedi Knight Anakin;7
-Severus Bell;CC-1119 "Appo";6
-Severus Bell;Clone Sergeant's ARC-170;7*
-Severus Bell;Rex's ARC-170;3*
-Severus Bell;ARC Trooper;8
-Severus Bell;The Armorer;3
-Severus Bell;Asajj Ventress (Dark Disciple);-1
-Severus Bell;Asajj Ventress;5
-Severus Bell;Aurra Sing;5
-Severus Bell;B1 Battle Droid;3
-Severus Bell;Mercenary Guard Droid (B1);-1
-Severus Bell;B2 Super Battle Droid;3
-Severus Bell;Echo;5
-Severus Bell;Hunter;5
-Severus Bell;Omega;1
-Severus Bell;Tech;5
-Severus Bell;Wrecker;5
-Severus Bell;Barriss Offee;5
-Severus Bell;Bastila Shan;-1
-Severus Bell;Bastila Shan (Fallen);3
-Severus Bell;Batcher;-1
-Severus Bell;Baze Malbus;-1
-Severus Bell;BB-8;-1
-Severus Bell;Biggs Darklighter;2
-Severus Bell;Colonel Ward;-1
-Severus Bell;Bistan;7
-Severus Bell;Plo Koon's Jedi Starfighter;7*
-Severus Bell;Boba Fett;7
-Severus Bell;Bodhi Rook;-1
-Severus Bell;Bo-Katan Kryze;5
-Severus Bell;Gungan Boomadier;5
-Severus Bell;Bossk;7
-Severus Bell;Boss Nass;5
-Severus Bell;Boushh (Leia Organa);5
-Severus Bell;Brutus;5
-Severus Bell;BT-1;5
-Severus Bell;Rebel B-wing;4*
-Severus Bell;Threepio & Chewie;6
-Severus Bell;C-3PO;3
-Severus Bell;Cad Bane;7
-Severus Bell;Cal Kestis;-1
-Severus Bell;Canderous Ordo;1
-Severus Bell;Chimaera;7*
-Severus Bell;Finalizer;7*
-Severus Bell;Endurance;7*
-Severus Bell;Malevolence;5*
-Severus Bell;Home One;7*
-Severus Bell;Negotiator;7*
-Severus Bell;Profundity;5*
-Severus Bell;Executrix;7*
-Severus Bell;Captain Drogan;5
-Severus Bell;Captain Enoch;7
-Severus Bell;Captain Rex;3
-Severus Bell;Captain Silvo;5
-Severus Bell;Captain Tarpals;5
-Severus Bell;Cara Dune;0
-Severus Bell;Captain Carson Teva;-1
-Severus Bell;Carth Onasi;-1
-Severus Bell;Cassian Andor;8
-Severus Bell;CC-2224 "Cody";5
-Severus Bell;Cere Junda;7
-Severus Bell;Chewbacca;3
-Severus Bell;Chief Chirpa;-1
-Severus Bell;Chief Nebit;-1
-Severus Bell;Chirrut Îmwe;-1
-Severus Bell;Chopper;0
-Severus Bell;Cinta Kaz;-1
-Severus Bell;Clone Sergeant - Phase I;5
-Severus Bell;Clone Wars Chewbacca;-1
-Severus Bell;Colonel Starck;5
-Severus Bell;Commander Ahsoka Tano;9
-Severus Bell;Commander Luke Skywalker;4
-Severus Bell;Kylo Ren's Command Shuttle;7*
-Severus Bell;Coruscant Underworld Police;-1
-Severus Bell;Count Dooku;8
-Severus Bell;Crosshair (Scarred);-1
-Severus Bell;CT-21-0408 "Echo";7
-Severus Bell;CT-5555 "Fives";7
-Severus Bell;CT-7567 "Rex";7
-Severus Bell;Old Daka;3
-Severus Bell;Rey (Dark Side Vision);6
-Severus Bell;Dark Trooper;-1
-Severus Bell;Darth Bane;8
-Severus Bell;Darth Jar Jar;3
-Severus Bell;Darth Malak;7
-Severus Bell;Darth Malgus;5
-Severus Bell;Darth Nihilus;-1
-Severus Bell;Darth Revan;5
-Severus Bell;Darth Sidious;7
-Severus Bell;Darth Sion;5
-Severus Bell;Darth Talon;5
-Severus Bell;Darth Traya;4
-Severus Bell;Dash Rendar;7
-Severus Bell;Dathcha;-1
-Severus Bell;Death Trooper;-1
-Severus Bell;Death Trooper (Peridea);7
-Severus Bell;Dedra Meero;-1
-Severus Bell;Dengar;1
-Severus Bell;Depa Billaba;5
-Severus Bell;Director Krennic;5
-Severus Bell;Disguised Clone Trooper;7
-Severus Bell;Droideka;3
-Severus Bell;Ebon Hawk;5*
-Severus Bell;Edrio Two Tubes;-1
-Severus Bell;Eeth Koth;-1
-Severus Bell;Eighth Brother;5
-Severus Bell;Embo;7
-Severus Bell;Emperor Palpatine;7
-Severus Bell;Enfys Nest;-1
-Severus Bell;Resistance Hero Finn;3
-Severus Bell;Resistance Hero Poe;1
-Severus Bell;Ewok Elder;-1
-Severus Bell;Ewok Scout;-1
-Severus Bell;Ezra Bridger;5
-Severus Bell;Fennec Shand;1
-Severus Bell;Fifth Brother;5
-Severus Bell;Finn;-1
-Severus Bell;First Order Executioner;6
-Severus Bell;First Order Officer;6
-Severus Bell;First Order SF TIE Pilot;6
-Severus Bell;TIE Echelon;4*
-Severus Bell;First Order TIE Pilot;7
-Severus Bell;First Order Stormtrooper;7
-Severus Bell;Sith Trooper;6
-Severus Bell;Ahsoka Tano (Fulcrum);9
-Severus Bell;Gamorrean Guard;5
-Severus Bell;Gar Saxon;-1
-Severus Bell;Gauntlet Starfighter;4*
-Severus Bell;General Hux;6
-Severus Bell;General Kenobi;8
-Severus Bell;General Skywalker;8
-Severus Bell;General Syndulla;5
-Severus Bell;Geonosian Brood Alpha;1
-Severus Bell;Geonosian Soldier;-1
-Severus Bell;Geonosian Spy;-1
-Severus Bell;Sun Fac's Geonosian Starfighter;4*
-Severus Bell;Geonosian Soldier's Starfighter;7*
-Severus Bell;Geonosian Spy's Starfighter;7*
-Severus Bell;Ghost;7*
-Severus Bell;Ahsoka Tano;7
-Severus Bell;Grogu & Anzellans;-1
-Severus Bell;Grand Admiral Thrawn;6
-Severus Bell;Grand Inquisitor;5
-Severus Bell;Grand Master Yoda;8
-Severus Bell;Grand Moff Tarkin;7
-Severus Bell;Great Mothers;3
-Severus Bell;Greedo;5
-Severus Bell;Greef Karga;0
-Severus Bell;General Grievous;7
-Severus Bell;Gungan Phalanx;5
-Severus Bell;Han Solo;8
-Severus Bell;Hera Syndulla;7
-Severus Bell;Hermit Yoda;5
-Severus Bell;HK-47;-1
-Severus Bell;Hondo Ohnaka;5
-Severus Bell;Captain Han Solo;3
-Severus Bell;Rebel Officer Leia Organa;3
-Severus Bell;Hoth Rebel Scout;-1
-Severus Bell;Hoth Rebel Soldier;-1
-Severus Bell;Hound's Tooth;7*
-Severus Bell;Mob Enforcer;-1
-Severus Bell;Hunter (Mercenary);-1
-Severus Bell;Huyang;7
-Severus Bell;Iden Versio;5
-Severus Bell;IG-11;0
-Severus Bell;IG-12 & Grogu;6
-Severus Bell;IG-2000;5*
-Severus Bell;IG-86 Sentinel Droid;-1
-Severus Bell;IG-88;1
-Severus Bell;IG-90;-1
-Severus Bell;Ima-Gun Di;-1
-Severus Bell;Imperial Probe Droid;-1
-Severus Bell;Imperial Super Commando;-1
-Severus Bell;Inquisitor Barriss;-1
-Severus Bell;Captain Ithano;5
-Severus Bell;Jango Fett;7
-Severus Bell;Jar Jar Binks;5
-Severus Bell;Jawa;6
-Severus Bell;Jawa Engineer;-1
-Severus Bell;Jawa Scavenger;-1
-Severus Bell;Jaxxon;1
-Severus Bell;Jedi Knight Cal Kestis;7
-Severus Bell;Jedi Consular;-1
-Severus Bell;Jedi Knight Guardian;-1
-Severus Bell;Jedi Knight Luke Skywalker;6
-Severus Bell;Jedi Knight Revan;5
-Severus Bell;Jedi Master Kenobi;7
-Severus Bell;Jedi Master Mace Windu;5
-Severus Bell;Ahsoka Tano's Jedi Starfighter;7*
-Severus Bell;Anakin's Eta-2 Starfighter;7*
-Severus Bell;Jedi Consular's Starfighter;6*
-Severus Bell;Jolee Bindo;-1
-Severus Bell;Juhani;-1
-Severus Bell;Jyn Erso;7
-Severus Bell;K-2SO;1
-Severus Bell;Kanan Jarrus;1
-Severus Bell;Kelleran Beq;6
-Severus Bell;Kit Fisto;-1
-Severus Bell;Kix;3
-Severus Bell;Kleya Marki;-1
-Severus Bell;Krrsantan;1
-Severus Bell;Kuiil;0
-Severus Bell;KX Security Droid;-1
-Severus Bell;Kyle Katarn;5
-Severus Bell;Kylo Ren;7
-Severus Bell;Kylo Ren (Unmasked);7
-Severus Bell;L3-37;-1
-Severus Bell;Lobot;5
-Severus Bell;Logray;-1
-Severus Bell;Lord Vader;10
-Severus Bell;Luke Skywalker (Farmboy);1
-Severus Bell;Starkiller (Luke Concept);-1
-Severus Bell;Luminara Unduli;-1
-Severus Bell;Mace Windu;5
-Severus Bell;Magmatrooper;5
-Severus Bell;IG-100 MagnaGuard;5
-Severus Bell;Major Partagaz;-1
-Severus Bell;Mara Jade, The Emperor's Hand;5
-Severus Bell;Mara Jade Skywalker;-1
-Severus Bell;Marauder;3*
-Severus Bell;Marrok;5
-Severus Bell;Master Qui-Gon;3
-Severus Bell;Darth Maul;5
-Severus Bell;Merrin;3
-Severus Bell;Han's Millennium Falcon;7*
-Severus Bell;Rey's Millennium Falcon;3*
-Severus Bell;Mission Vao;-1
-Severus Bell;Moff Gideon;-1
-Severus Bell;Mon Mothma;7
-Severus Bell;Morgan Elsbeth;3
-Severus Bell;Mother Talzin;3
-Severus Bell;Nightsister Acolyte;3
-Severus Bell;Nightsister Initiate;3
-Severus Bell;Nightsister Spirit;3
-Severus Bell;Nightsister Zombie;3
-Severus Bell;Night Trooper;7
-Severus Bell;Ninth Sister;5
-Severus Bell;Nute Gunray;7
-Severus Bell;Obi-Wan Kenobi (Old Ben);1
-Severus Bell;Omega (Fugitive);-1
-Severus Bell;CX-2;6
-Severus Bell;Outrider;7*
-Severus Bell;Padawan Obi-Wan;3
-Severus Bell;Padawan Sabine Wren;7
-Severus Bell;Padmé Amidala;8
-Severus Bell;Pao;1
-Severus Bell;Paploo;-1
-Severus Bell;Paz Vizsla;6
-Severus Bell;Phantom II;7*
-Severus Bell;Captain Phasma;7
-Severus Bell;Plo Koon;8
-Severus Bell;Poe Dameron;-1
-Severus Bell;Poggle the Lesser;-1
-Severus Bell;Princess Kneesaa;5
-Severus Bell;Princess Leia;0
-Severus Bell;Punishing One;5*
-Severus Bell;Qi'ra;-1
-Severus Bell;Quiggold;5
-Severus Bell;Qui-Gon Jinn;5
-Severus Bell;R2-D2;3
-Severus Bell;R5-D4;-1
-Severus Bell;Zeb Orrelios (New Republic Pilot);-1
-Severus Bell;Razor Crest;7*
-Severus Bell;Snowtrooper Commander;-1
-Severus Bell;Resistance Pilot;-1
-Severus Bell;Resistance Trooper;-1
-Severus Bell;Rey (Scavenger);1
-Severus Bell;Rey (Jedi Training);-1
-Severus Bell;Rogue One;7*
-Severus Bell;Royal Guard;5
-Severus Bell;Sabine Wren;1
-Severus Bell;Sana Starros;5
-Severus Bell;Savage Opress;5
-Severus Bell;Saw Gerrera;-1
-Severus Bell;Scarif Rebel Pathfinder;1
-Severus Bell;RC-1262 "Scorch";7
-Severus Bell;Scout Trooper;5
-Severus Bell;Second Sister;5
-Severus Bell;Seventh Sister;7
-Severus Bell;Shaak Ti;7
-Severus Bell;Shin Hati;1
-Severus Bell;Shoretrooper;-1
-Severus Bell;Sith Assassin;-1
-Severus Bell;Sith Fighter;2*
-Severus Bell;Scimitar;4*
-Severus Bell;Sith Marauder;7
-Severus Bell;Sith Eternal Emperor;7
-Severus Bell;Mark VI Interceptor;2*
-Severus Bell;Sith Empire Trooper;-1
-Severus Bell;Slave I;7*
-Severus Bell;Veteran Smuggler Chewbacca;-1
-Severus Bell;Veteran Smuggler Han Solo;6
-Severus Bell;Snowtrooper;5
-Severus Bell;STAP;4
-Severus Bell;Starkiller;5
-Severus Bell;Stormtrooper;5
-Severus Bell;Stormtrooper (Concept);-1
-Severus Bell;Stormtrooper Han;0
-Severus Bell;Stormtrooper Luke;-1
-Severus Bell;Sun Fac;1
-Severus Bell;Supreme Leader Kylo Ren;9
-Severus Bell;T3-M4;-1
-Severus Bell;Talia;3
-Severus Bell;Tarfful;-1
-Severus Bell;Teebo;-1
-Severus Bell;The Mandalorian;2
-Severus Bell;The Mandalorian (Beskar Armor);0
-Severus Bell;The Ronin;2
-Severus Bell;TIE Advanced x1;7*
-Severus Bell;Imperial TIE Bomber;7*
-Severus Bell;TIE Dagger;6*
-Severus Bell;TIE Defender;7*
-Severus Bell;First Order TIE Fighter;7*
-Severus Bell;First Order SF TIE Fighter;4*
-Severus Bell;Imperial TIE Fighter;7*
-Severus Bell;TIE Fighter Pilot;-1
-Severus Bell;TIE/IN Interceptor Prototype;5*
-Severus Bell;TIE Reaper;2*
-Severus Bell;TIE Silencer;7*
-Severus Bell;0-0-0;5
-Severus Bell;Tusken Chieftain;5
-Severus Bell;Tusken Warrior;5
-Severus Bell;Tusken Raider;7
-Severus Bell;Tusken Shaman;5
-Severus Bell;Ugnaught;-1
-Severus Bell;Umbaran Starfighter;7*
-Severus Bell;Skiff Guard (Lando Calrissian);6
-Severus Bell;URoRRuR'R'R;5
-Severus Bell;Cassian's U-wing;7*
-Severus Bell;Bistan's U-wing;7*
-Severus Bell;Darth Vader;7
-Severus Bell;Darth Vader (Duel's End);3
-Severus Bell;Vane;5
-Severus Bell;Temple Guard;5
-Severus Bell;General Veers;5
-Severus Bell;Vel Sartha;-1
-Severus Bell;Visas Marr;-1
-Severus Bell;Vulture Droid;5*
-Severus Bell;Wampa;7
-Severus Bell;Wat Tambor;7
-Severus Bell;Wedge Antilles;1
-Severus Bell;Wicket;5
-Severus Bell;Wrecker (Mercenary);-1
-Severus Bell;Xanadu Blood;7*
-Severus Bell;Wedge Antilles's X-wing;7*
-Severus Bell;Biggs Darklighter's X-wing;7*
-Severus Bell;Resistance X-wing;1*
-Severus Bell;Yoda & Chewie;-1
-Severus Bell;Yoda (Dark Side Vision);2
-Severus Bell;Vandor Chewbacca;-1
-Severus Bell;Young Han Solo;-1
-Severus Bell;BTL-B Y-wing Starfighter;7*
-Severus Bell;Rebel Y-wing;7*
-Severus Bell;Zaalbar;-1
-Severus Bell;Zam Wesell;7
-Severus Bell;Garazeb "Zeb" Orrelios;1
-Severus Bell;Zorii Bliss;-1
-Severus Bell;Zuckuss;-1
+PIESEŁ;4-LOM;5
+PIESEŁ;50R-T;1
+PIESEŁ;Aayla Secura;-1
+PIESEŁ;Adelphi Ranger;-1
+PIESEŁ;Lando Calrissian;5
+PIESEŁ;Admiral Ackbar;3
+PIESEŁ;Admiral Piett;8
+PIESEŁ;Admiral Raddus;9
+PIESEŁ;Ahsoka Tano (Snips);9
+PIESEŁ;Amilyn Holdo;-1
+PIESEŁ;Jedi Knight Anakin;1
+PIESEŁ;CC-1119 "Appo";5
+PIESEŁ;Clone Sergeant's ARC-170;7*
+PIESEŁ;Rex's ARC-170;5*
+PIESEŁ;ARC Trooper;6
+PIESEŁ;The Armorer;3
+PIESEŁ;Asajj Ventress (Dark Disciple);-1
+PIESEŁ;Asajj Ventress;5
+PIESEŁ;Aurra Sing;6
+PIESEŁ;B1 Battle Droid;4
+PIESEŁ;Mercenary Guard Droid (B1);0
+PIESEŁ;B2 Super Battle Droid;4
+PIESEŁ;Echo;6
+PIESEŁ;Hunter;5
+PIESEŁ;Omega;-1
+PIESEŁ;Tech;5
+PIESEŁ;Wrecker;5
+PIESEŁ;Barriss Offee;5
+PIESEŁ;Bastila Shan;5
+PIESEŁ;Bastila Shan (Fallen);5
+PIESEŁ;Batcher;-1
+PIESEŁ;Baylan Skoll;7
+PIESEŁ;Baze Malbus;-1
+PIESEŁ;BB-8;-1
+PIESEŁ;Ben Solo;-1
+PIESEŁ;Biggs Darklighter;3
+PIESEŁ;Colonel Ward;-1
+PIESEŁ;Bistan;5
+PIESEŁ;Plo Koon's Jedi Starfighter;7*
+PIESEŁ;Boba Fett;8
+PIESEŁ;Boba Fett, Scion of Jango;-1
+PIESEŁ;Bodhi Rook;5
+PIESEŁ;Bo-Katan Kryze;7
+PIESEŁ;Gungan Boomadier;5
+PIESEŁ;Bossk;5
+PIESEŁ;Boss Nass;5
+PIESEŁ;Boushh (Leia Organa);7
+PIESEŁ;Brutus;-1
+PIESEŁ;BT-1;-1
+PIESEŁ;Rebel B-wing;4*
+PIESEŁ;Threepio & Chewie;7
+PIESEŁ;C-3PO;7
+PIESEŁ;Cad Bane;5
+PIESEŁ;Cal Kestis;6
+PIESEŁ;Canderous Ordo;-1
+PIESEŁ;Chimaera;7*
+PIESEŁ;Executor;6*
+PIESEŁ;Finalizer;7*
+PIESEŁ;Endurance;7*
+PIESEŁ;Malevolence;7*
+PIESEŁ;Home One;7*
+PIESEŁ;Negotiator;7*
+PIESEŁ;Profundity;4*
+PIESEŁ;Executrix;7*
+PIESEŁ;Captain Drogan;7
+PIESEŁ;Captain Enoch;7
+PIESEŁ;Captain Rex;7
+PIESEŁ;Captain Silvo;6
+PIESEŁ;Captain Tarpals;5
+PIESEŁ;Cara Dune;0
+PIESEŁ;Captain Carson Teva;-1
+PIESEŁ;Carth Onasi;-1
+PIESEŁ;Cassian Andor;8
+PIESEŁ;Cassian Andor (Undercover);2
+PIESEŁ;CC-2224 "Cody";-1
+PIESEŁ;Cere Junda;7
+PIESEŁ;Chewbacca;6
+PIESEŁ;Chief Chirpa;5
+PIESEŁ;Chief Nebit;-1
+PIESEŁ;Chirrut Îmwe;-1
+PIESEŁ;Chopper;1
+PIESEŁ;Cinta Kaz;4
+PIESEŁ;Clone Sergeant - Phase I;-1
+PIESEŁ;Clone Wars Chewbacca;-1
+PIESEŁ;Colonel Starck;5
+PIESEŁ;Comeuppance;3*
+PIESEŁ;Commander Ahsoka Tano;9
+PIESEŁ;Commander Luke Skywalker;7
+PIESEŁ;Kylo Ren's Command Shuttle;7*
+PIESEŁ;Coruscant Underworld Police;-1
+PIESEŁ;Count Dooku;5
+PIESEŁ;Crosshair (Scarred);-1
+PIESEŁ;CT-21-0408 "Echo";1
+PIESEŁ;CT-5555 "Fives";5
+PIESEŁ;CT-7567 "Rex";7
+PIESEŁ;Old Daka;-1
+PIESEŁ;Rey (Dark Side Vision);7
+PIESEŁ;Dark Trooper;2
+PIESEŁ;Darth Bane;8
+PIESEŁ;Darth Jar Jar;4
+PIESEŁ;Darth Malak;3
+PIESEŁ;Darth Nihilus;-1
+PIESEŁ;Darth Revan;3
+PIESEŁ;Darth Sidious;5
+PIESEŁ;Darth Sion;-1
+PIESEŁ;Darth Talon;5
+PIESEŁ;Darth Traya;-1
+PIESEŁ;Dash Rendar;7
+PIESEŁ;Dathcha;-1
+PIESEŁ;Death Trooper;-1
+PIESEŁ;Death Trooper (Peridea);7
+PIESEŁ;Dedra Meero;3
+PIESEŁ;Dengar;5
+PIESEŁ;Depa Billaba;-1
+PIESEŁ;Director Krennic;0
+PIESEŁ;Disguised Clone Trooper;5
+PIESEŁ;Droideka;5
+PIESEŁ;Ebon Hawk;4*
+PIESEŁ;Edrio Two Tubes;-1
+PIESEŁ;Eeth Koth;-1
+PIESEŁ;Eighth Brother;5
+PIESEŁ;Embo;-1
+PIESEŁ;Emperor Palpatine;7
+PIESEŁ;Emperor's Shuttle;3*
+PIESEŁ;Enfys Nest;-1
+PIESEŁ;Resistance Hero Finn;-1
+PIESEŁ;Resistance Hero Poe;-1
+PIESEŁ;Ewok Elder;5
+PIESEŁ;Ewok Scout;-1
+PIESEŁ;Ezra Bridger;5
+PIESEŁ;Ezra Bridger (Exile);-1
+PIESEŁ;Fennec Shand;7
+PIESEŁ;Fifth Brother;7
+PIESEŁ;Finn;-1
+PIESEŁ;First Order Executioner;5
+PIESEŁ;First Order Officer;5
+PIESEŁ;First Order SF TIE Pilot;3
+PIESEŁ;TIE Echelon;7*
+PIESEŁ;First Order TIE Pilot;3
+PIESEŁ;First Order Stormtrooper;5
+PIESEŁ;Sith Trooper;5
+PIESEŁ;Ahsoka Tano (Fulcrum);9
+PIESEŁ;Gamorrean Guard;5
+PIESEŁ;Gar Saxon;-1
+PIESEŁ;Gauntlet Starfighter;7*
+PIESEŁ;General Hux;5
+PIESEŁ;General Kenobi;0
+PIESEŁ;General Skywalker;8
+PIESEŁ;General Syndulla;5
+PIESEŁ;Geonosian Brood Alpha;-1
+PIESEŁ;Geonosian Soldier;-1
+PIESEŁ;Geonosian Spy;-1
+PIESEŁ;Sun Fac's Geonosian Starfighter;7*
+PIESEŁ;Geonosian Soldier's Starfighter;7*
+PIESEŁ;Geonosian Spy's Starfighter;7*
+PIESEŁ;Ghost;7*
+PIESEŁ;Leia Organa;9
+PIESEŁ;Grogu & Anzellans;-1
+PIESEŁ;Grand Admiral Thrawn;7
+PIESEŁ;Grand Inquisitor;7
+PIESEŁ;Jedi Master Luke Skywalker;8
+PIESEŁ;Grand Master Yoda;1
+PIESEŁ;Grand Moff Tarkin;9
+PIESEŁ;Great Mothers;7
+PIESEŁ;Greedo;6
+PIESEŁ;Greef Karga;1
+PIESEŁ;General Grievous;5
+PIESEŁ;Gungan Phalanx;5
+PIESEŁ;Han Solo;8
+PIESEŁ;Hera Syndulla;5
+PIESEŁ;Hermit Yoda;5
+PIESEŁ;HK-47;-1
+PIESEŁ;Hondo Ohnaka;7
+PIESEŁ;Captain Han Solo;5
+PIESEŁ;Rebel Officer Leia Organa;5
+PIESEŁ;Hoth Rebel Scout;-1
+PIESEŁ;Hoth Rebel Soldier;-1
+PIESEŁ;Hound's Tooth;7*
+PIESEŁ;Mob Enforcer;5
+PIESEŁ;Hunter (Mercenary);-1
+PIESEŁ;Huyang;5
+PIESEŁ;Hyena Bomber;7*
+PIESEŁ;Iden Versio;5
+PIESEŁ;IG-11;1
+PIESEŁ;IG-12 & Grogu;7
+PIESEŁ;IG-2000;7*
+PIESEŁ;IG-86 Sentinel Droid;-1
+PIESEŁ;IG-88;5
+PIESEŁ;IG-90;-1
+PIESEŁ;Ima-Gun Di;-1
+PIESEŁ;Imperial Probe Droid;-1
+PIESEŁ;Imperial Super Commando;1
+PIESEŁ;Inquisitor Barriss;-1
+PIESEŁ;Captain Ithano;5
+PIESEŁ;Jabba the Hutt;8
+PIESEŁ;Jango Fett;5
+PIESEŁ;Jar Jar Binks;6
+PIESEŁ;Jawa;5
+PIESEŁ;Jawa Engineer;-1
+PIESEŁ;Jawa Scavenger;-1
+PIESEŁ;Jaxxon;-1
+PIESEŁ;Jedi Knight Cal Kestis;7
+PIESEŁ;Jedi Consular;-1
+PIESEŁ;Jedi Knight Guardian;-1
+PIESEŁ;Jedi Knight Luke Skywalker;7
+PIESEŁ;Jedi Knight Revan;5
+PIESEŁ;Ahsoka Tano's Jedi Starfighter;7*
+PIESEŁ;Anakin's Eta-2 Starfighter;7*
+PIESEŁ;Jedi Consular's Starfighter;7*
+PIESEŁ;Jolee Bindo;-1
+PIESEŁ;Juhani;-1
+PIESEŁ;Jyn Erso;5
+PIESEŁ;K-2SO;-1
+PIESEŁ;Kanan Jarrus;1
+PIESEŁ;Kelleran Beq;7
+PIESEŁ;Kit Fisto;-1
+PIESEŁ;Kix;-1
+PIESEŁ;Kleya Marki;4
+PIESEŁ;Krrsantan;8
+PIESEŁ;Kuiil;1
+PIESEŁ;KX Security Droid;-1
+PIESEŁ;Kyle Katarn;5
+PIESEŁ;Kylo Ren;7
+PIESEŁ;Kylo Ren (Unmasked);7
+PIESEŁ;L3-37;-1
+PIESEŁ;Leia (Jedi Training);7
+PIESEŁ;Lobot;5
+PIESEŁ;Logray;5
+PIESEŁ;Luke Skywalker (Farmboy);0
+PIESEŁ;Starkiller (Luke Concept);4
+PIESEŁ;Luminara Unduli;-1
+PIESEŁ;Luthen Rael;-1
+PIESEŁ;Mace Windu;1
+PIESEŁ;Magmatrooper;-1
+PIESEŁ;IG-100 MagnaGuard;5
+PIESEŁ;Major Partagaz;3
+PIESEŁ;Bo-Katan (Mand'alor);7
+PIESEŁ;Mara Jade, The Emperor's Hand;6
+PIESEŁ;Mara Jade Skywalker;4
+PIESEŁ;Marauder;6*
+PIESEŁ;Marrok;7
+PIESEŁ;Master Qui-Gon;9
+PIESEŁ;Darth Maul;5
+PIESEŁ;Maul;-1
+PIESEŁ;Merrin;5
+PIESEŁ;MG-100 StarFortress SF-17;2*
+PIESEŁ;Han's Millennium Falcon;7*
+PIESEŁ;Rey's Millennium Falcon;5*
+PIESEŁ;Lando's Millennium Falcon;4*
+PIESEŁ;Mission Vao;-1
+PIESEŁ;Moff Gideon;-1
+PIESEŁ;Dark Trooper Moff Gideon;-1
+PIESEŁ;Mon Mothma;5
+PIESEŁ;Morgan Elsbeth;7
+PIESEŁ;Mother Talzin;-1
+PIESEŁ;Nightsister Acolyte;-1
+PIESEŁ;Nightsister Initiate;-1
+PIESEŁ;Nightsister Spirit;5
+PIESEŁ;Nightsister Zombie;5
+PIESEŁ;Night Trooper;7
+PIESEŁ;Ninth Sister;7
+PIESEŁ;Nute Gunray;-1
+PIESEŁ;Obi-Wan Kenobi (Old Ben);5
+PIESEŁ;Omega (Fugitive);-1
+PIESEŁ;CX-2;5
+PIESEŁ;Outrider;7*
+PIESEŁ;Padawan Obi-Wan;9
+PIESEŁ;Padawan Sabine Wren;5
+PIESEŁ;Padmé Amidala;-1
+PIESEŁ;Pao;5
+PIESEŁ;Paploo;-1
+PIESEŁ;Paz Vizsla;7
+PIESEŁ;Phantom II;7*
+PIESEŁ;Captain Phasma;5
+PIESEŁ;Plo Koon;8
+PIESEŁ;Poe Dameron;-1
+PIESEŁ;Poggle the Lesser;-1
+PIESEŁ;Princess Kneesaa;7
+PIESEŁ;Princess Leia;3
+PIESEŁ;Punishing One;7*
+PIESEŁ;Qi'ra;-1
+PIESEŁ;Queen Amidala;8
+PIESEŁ;Quiggold;-1
+PIESEŁ;Qui-Gon Jinn;-1
+PIESEŁ;R2-D2;8
+PIESEŁ;R5-D4;-1
+PIESEŁ;Rotta the Hutt;4
+PIESEŁ;Zeb Orrelios (New Republic Pilot);-1
+PIESEŁ;Range Trooper;5
+PIESEŁ;Raven's Claw;7*
+PIESEŁ;Razor Crest;7*
+PIESEŁ;Snowtrooper Commander;-1
+PIESEŁ;Resistance Pilot;-1
+PIESEŁ;Resistance Trooper;-1
+PIESEŁ;Rey (Scavenger);1
+PIESEŁ;Rey (Jedi Training);7
+PIESEŁ;Rogue One;7*
+PIESEŁ;Rose Tico;-1
+PIESEŁ;Royal Guard;5
+PIESEŁ;Sabine Wren;1
+PIESEŁ;Savage Opress;-1
+PIESEŁ;Saw Gerrera;3
+PIESEŁ;Scarif Rebel Pathfinder;-1
+PIESEŁ;RC-1262 "Scorch";9
+PIESEŁ;Scout Trooper;7
+PIESEŁ;Scythe;7*
+PIESEŁ;Second Sister;5
+PIESEŁ;Seventh Sister;7
+PIESEŁ;Shaak Ti;6
+PIESEŁ;Shin Hati;7
+PIESEŁ;Shoretrooper;-1
+PIESEŁ;Sith Assassin;-1
+PIESEŁ;B-28 Extinction-class Bomber;3*
+PIESEŁ;Sith Fighter;3*
+PIESEŁ;Scimitar;7*
+PIESEŁ;Sith Marauder;6
+PIESEŁ;Mark VI Interceptor;3*
+PIESEŁ;Sith Empire Trooper;5
+PIESEŁ;Slave I;7*
+PIESEŁ;Veteran Smuggler Chewbacca;-1
+PIESEŁ;Veteran Smuggler Han Solo;3
+PIESEŁ;Snowtrooper;-1
+PIESEŁ;STAP;6
+PIESEŁ;Starkiller;7
+PIESEŁ;Stormtrooper;-1
+PIESEŁ;Stormtrooper (Concept);4
+PIESEŁ;Stormtrooper Han;0
+PIESEŁ;Stormtrooper Luke;-1
+PIESEŁ;Sun Fac;1
+PIESEŁ;Supreme Leader Kylo Ren;8
+PIESEŁ;T3-M4;-1
+PIESEŁ;Talia;-1
+PIESEŁ;Tarfful;-1
+PIESEŁ;Taron Malicos;-1
+PIESEŁ;Teebo;-1
+PIESEŁ;The Mandalorian;1
+PIESEŁ;The Mandalorian (Beskar Armor);7
+PIESEŁ;The Ronin;4
+PIESEŁ;Third Sister;7
+PIESEŁ;TIE Advanced x1;7*
+PIESEŁ;Imperial TIE Bomber;7*
+PIESEŁ;TIE Dagger;7*
+PIESEŁ;TIE Defender;6*
+PIESEŁ;First Order TIE Fighter;7*
+PIESEŁ;First Order SF TIE Fighter;7*
+PIESEŁ;Imperial TIE Fighter;7*
+PIESEŁ;TIE Fighter Pilot;5
+PIESEŁ;TIE/IN Interceptor Prototype;5*
+PIESEŁ;TIE Reaper;2*
+PIESEŁ;TIE Silencer;7*
+PIESEŁ;Admiral Trench;-1
+PIESEŁ;Tusken Raider;-1
+PIESEŁ;Tusken Shaman;-1
+PIESEŁ;Ugnaught;-1
+PIESEŁ;Umbaran Starfighter;7*
+PIESEŁ;Skiff Guard (Lando Calrissian);6
+PIESEŁ;URoRRuR'R'R;5
+PIESEŁ;Cassian's U-wing;7*
+PIESEŁ;Bistan's U-wing;7*
+PIESEŁ;Darth Vader;7
+PIESEŁ;Darth Vader (Duel's End);-1
+PIESEŁ;Vane;6
+PIESEŁ;Temple Guard;-1
+PIESEŁ;General Veers;5
+PIESEŁ;Vel Sartha;4
+PIESEŁ;Visas Marr;5
+PIESEŁ;Vulture Droid;7*
+PIESEŁ;Wampa;5
+PIESEŁ;Wat Tambor;4
+PIESEŁ;Wedge Antilles;3
+PIESEŁ;Wicket;5
+PIESEŁ;Wrecker (Mercenary);-1
+PIESEŁ;Xanadu Blood;7*
+PIESEŁ;Poe Dameron's X-wing;6*
+PIESEŁ;Wedge Antilles's X-wing;7*
+PIESEŁ;Biggs Darklighter's X-wing;7*
+PIESEŁ;Resistance X-wing;7*
+PIESEŁ;Yoda & Chewie;-1
+PIESEŁ;Yoda (Dark Side Vision);4
+PIESEŁ;Vandor Chewbacca;-1
+PIESEŁ;Young Han Solo;-1
+PIESEŁ;Young Lando Calrissian;-1
+PIESEŁ;BTL-B Y-wing Starfighter;4*
+PIESEŁ;Rebel Y-wing;7*
+PIESEŁ;Zaalbar;-1
+PIESEŁ;Zam Wesell;-1
+PIESEŁ;Garazeb "Zeb" Orrelios;-1
+PIESEŁ;Zorii Bliss;-1
+PIESEŁ;Zuckuss;5
